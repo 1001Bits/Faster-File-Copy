@@ -1104,7 +1104,7 @@ namespace
 {
     bool LoadPlugin(const SKSE::LoadInterface* a_skse, bool& a_runtimeMutated)
     {
-        SKSE::Init(a_skse);
+        SKSE::Init(a_skse, false);
         InitializeLog();
         QueryPerformanceFrequency(&s_qpcFreq);
         LARGE_INTEGER archiveInitStart{}, archiveInitEnd{};
